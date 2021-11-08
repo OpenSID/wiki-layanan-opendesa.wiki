@@ -12,7 +12,7 @@ Pada proses biasa, layanan OpenDesa hanya bisa dipesan dan diaktifkan setelah la
  
 1. Desa tetap harus memulai proses pendaftaran, minimal sampai verifikasi email, sebelum layanan bisa diaktifkan.
 2. Setelah status pendaftaran desa sudah pada tahap email telah diverifikasi, OpenDesa dapat membuat dan mengaktifkan layanan yg dipesan, meskipun belum pada tahap perjanjian telah terdaftar.
-3. Layanan tersebut akan tetap aktif dalam masa kelonggaran, yaitu 7 hari. Yaitu, setelah 7 hari dan status desa belum juga terdaftar, maka layanan akan terkunci secara otomatis. 
+3. Layanan tersebut akan tetap aktif dalam masa kelonggaran, yaitu 7 hari. Setelah 7 hari dan status desa belum juga terdaftar, maka layanan akan terkunci secara otomatis. 
 4. Layanan yg terkunci akan diaktifkan lagi secara otomatis, setelah status desa menjadi terdaftar.
 5. Sebagai kelonggaran tambahan, juga disediakan fitur untuk menambah masa kelonggaran 7 hari lagi. Penambahan masa kelonggaran tambahan tersebut dilakukan OpenDesa di aplikasi Layanan, dan dapat digunakan jika dirasa memang diperlukan.
 
