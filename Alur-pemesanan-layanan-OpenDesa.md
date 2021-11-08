@@ -12,7 +12,7 @@ Di langkah 4, akan dibuat pelanggan baru di Layanan, dan token akan otomatis dip
 
 Setelah langkah 5 token akan otomatis terupdate di OpenSID, dan pelanggan bisa mengakses fitur Premium, jika memesan Premium.
 
-## Skenario 1. Pelanggan premium baru yg sdh memiliki OpenSID umum yg mereka kelola sendiri.  
+## Skenario 2. Pelanggan premium baru yg sdh memiliki OpenSID umum yg mereka kelola sendiri.  
 
 Langkahnya:
 
